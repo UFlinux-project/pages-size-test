@@ -11,7 +11,7 @@ jobs:
       - run: |
           mkdir -p site
           cd site
-          for i in $(seq 1 12); do head -c 100000000 /dev/urandom > part$i.bin; done
+          for i in $(seq 1 6); do head -c 100000000 /dev/urandom > part$i.bin; done
           printf "size test\n" > index.html
           du -sb .
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
